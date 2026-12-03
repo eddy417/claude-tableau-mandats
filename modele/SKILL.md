@@ -85,7 +85,7 @@ Fais les étapes 1 à 3 de la demande A. Puis réponds dans la conversation, san
 - **« Baisse de prix 12 rue Paradis à 299 000 € »** : change le prix affiché.<!-- SI_DOSSIER_VENTE --> Ajoute une ligne datée à l'historique du « Suivi du dossier » (`Baisse de prix : 320 000 € → 299 000 €`).<!-- FIN_SI -->
 - **« Le 12 rue Paradis est sous compromis / vendu / retiré »** : change le statut.
 - **« Mandat du 12 rue Paradis renouvelé jusqu'au 15 mars »** : note la nouvelle date de fin dans le signal et ne signale plus la fin du mandat avant cette date.
-- **« Retour de visite 12 rue Paradis, M. Roux : intéressé, trouve la cuisine petite »** : ajoute une ligne dans l'onglet `Visites` (date du jour sauf indication, bien, acheteur, mail et téléphone si tu les trouves dans l'onglet `Acheteurs` ou dans Gmail, retour, intérêt : `chaud`, `tiède` ou `froid` d'après ses mots). Si une ligne existe déjà pour cette visite, complète-la.
+- **« Retour de visite 12 rue Paradis, M. Roux : intéressé, trouve la cuisine petite »** : ajoute une ligne dans l'onglet `Visites` (date du jour sauf indication, bien, acheteur, mail et téléphone si tu les trouves dans l'onglet `Acheteurs` ou dans Gmail, retour, intérêt : `chaud`, `tiède` ou `froid` d'après ses mots). Si une ligne existe déjà pour cette visite, complète-la. Si le skill `note-client` est installé, c'est lui qui range les retours de visite : laisse-le faire et ne crée pas de deuxième ligne.
 
 Dis en une ligne ce que tu as changé.
 
